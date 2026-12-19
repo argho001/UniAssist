@@ -1,0 +1,62 @@
+# UniAssist Configuration
+# Secrets (GROQ_API_KEY, GEMINI_API_KEY) belong in environment variables or a local .env file.
+
+seed: 42
+
+classifier:
+  model_dir: "models/adaptive_rag_flan_t5_small"
+  max_length: 256
+  confidence_threshold: 0.6
+  device: "auto" # auto | cpu | cuda | mps
+  prompt_template: |
+    Classify the question for an Adaptive RAG system.
+    A = No retrieval needed.
+    B = One focused retrieval needed.
+    C = Multiple retrieval steps or sources needed.
+    Return exactly one letter: A, B, or C.
+    Question: {q}
+    Answer:
+
+llm:
+  provider: "gemini" # gemini | groq
+  fallback_provider: "groq" # groq | gemini | none
+  temperature: 0.0
+  max_tokens: 2048
+  timeout_seconds: 30
+  max_retries: 4
+  backoff_base_seconds: 1.5
+  cache_path: "data/cache/llm_cache.sqlite"
+  groq:
+    model: "qwen/qwen3.8-27b"
+    fallback_models:
+      - "openai/gpt-oss-120b"
+      - "openai/gpt-oss-20b"
+    base_url: "https://api.groq.com/openai/v1"
+  gemini:
+    model: "gemini-3.5-flash-lite"
+    base_url: "https://generativelanguage.googleapis.com/v1beta"
+
+retrieval:
+  # Pure dense FAISS IndexIVFPQ (no BM25)
+  mode: "dense"
+  index_type: "IndexIVFPQ"
+  ivfpq:
+    nlist: 16
+    m: 16
+    nbits: 8
+    nprobe: 8
+  index_dir: "data/index"
+  embedding_model: "intfloat/multilingual-e5-small"
+  top_k: 5
+  over_retrieve_k: 50
+  score_threshold: 0.25
+  max_multi_step_rounds: 3
+  allow_dummy_data: false
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  max_question_length: 600
+  rate_limit_per_minute: 30
+  cors_origins:
+    - "*"

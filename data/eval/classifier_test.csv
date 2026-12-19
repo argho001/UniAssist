@@ -1,0 +1,61 @@
+question,label,language
+hello,A,en
+how are you,A,en
+good morning uniassist,A,en
+thank you so much for the help,A,en
+my name is Argho,A,en
+what is my name?,A,en
+i read in Brac university,A,en
+i am a student of AIUB,A,en
+where do I study?,A,en
+who are you and what can you help with?,A,en
+what is the difference between semester and trimester?,A,en
+what does a credit hour mean in general?,A,en
+how should I prepare for private university admission tests?,A,en
+talk to me in english please,A,en
+হ্যালো,A,bn
+আমার নাম আরিফ,A,bn
+আমি এখন ব্র্যাক ইউনিভার্সিটিতে পড়ি,A,bn
+সেমিস্টার আর ট্রাইমেস্টারের পার্থক্য কী?,A,bn
+ami ewu te pori,A,banglish
+amar bondhu diu te pore,A,banglish
+what is the cradit need to brac cse,B,en
+BRAC University tuition fee per credit for CSE?,B,en
+What is NSU CSE admission fee?,B,en
+AIUB admission eligibility for undergraduate BBA?,B,en
+East West University lab fee for CSE?,B,en
+IUB minimum GPA requirement for SSC and HSC?,B,en
+DIU scholarship policy for golden GPA 5?,B,en
+UAP admission required documents list?,B,en
+UIU credit transfer policy details?,B,en
+AUST grading system and letter grades?,B,en
+SEU Spring 2027 application deadline?,B,en
+SUB tuition fee for pharmacy program?,B,en
+UITS admission test format?,B,en
+Uttara University waiver rules?,B,en
+ব্র্যাক ইউনিভার্সিটির টিউশন ফি কত?,B,bn
+এনএসইউ সিএসই ভর্তি যোগ্যতা কী?,B,bn
+ইস্ট ওয়েস্ট ইউনিভার্সিটির আবেদন ফি কত?,B,bn
+NSU er deadline kobe?,B,banglish
+UIU te CSE er total cost koto?,B,banglish
+SEU te bba er fee koto?,B,banglish
+which one is better AIUB or Brac for costing,C,en
+what is the cost the CSE and BBA in BRAC and AIUB,C,en
+Compare AUST and BRACU for CSE,C,en
+NSU vs IUB tuition fee and scholarship comparison,C,en
+Compare EWU and UIU admission requirements,C,en
+DIU vs UAP which is more affordable for CSE?,C,en
+SEU and Uttara University CSE fee comparison,C,en
+SUB vs UITS eligibility and fees for engineering?,C,en
+BRACU vs NSU vs AIUB for undergraduate CSE,C,en
+My GPA is 4.5 and budget is 8 lakh which university should I choose?,C,en
+With SSC 4.2 and HSC 4.0 which universities can I apply to for CSE?,C,en
+Which university offers the highest waiver for Golden A+?,C,en
+Compare admission deadlines and tuition fees of NSU and BRACU,C,en
+"BRAC tuition fee, deadline and scholarship koto?",C,banglish
+IUB ar EWU er moddhe konta bhalo CSE er jonno?,C,banglish
+UIU ar DIU er fee ar waiver er tulona koro,C,banglish
+"আমার GPA ৩.৫, কোথায় ভর্তি হতে পারব?",C,bn
+নর্থ সাউথ এবং ব্র্যাক ইউনিভার্সিটির মধ্যে তুলনা করো,C,bn
+এআইইউবি ও ইউআইইউ-এর টিউশন ফি ও স্কলারশিপের পার্থক্য কী?,C,bn
+কম বাজেটে সিএসই পড়ার জন্য কোন প্রাইভেট ইউনিভার্সিটি ভালো?,C,bn

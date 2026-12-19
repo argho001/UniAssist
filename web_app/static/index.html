@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UniAssist</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d63ff'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Inter,Arial,sans-serif' font-size='18' font-weight='700'%3EU%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="layout">
+    <!-- Left Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <button class="sidebar-brand" id="brand-btn" title="New chat">
+          <span class="brand-dot" aria-hidden="true">U</span>
+          <span class="brand-name">UniAssist</span>
+        </button>
+
+        <nav class="nav-list" aria-label="Primary navigation">
+          <button class="nav-item" id="new-chat-btn">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 20h9"></path>
+              <path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path>
+            </svg>
+            <span>New chat</span>
+          </button>
+
+          <button class="nav-item" data-prompt="Compare BRACU and AIUB for CSE with my GPA 4.5 and limited budget">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M8 12h8"></path>
+              <path d="M12 8v8"></path>
+            </svg>
+            <span>Compare universities</span>
+          </button>
+
+          <button class="nav-item" data-prompt="BRAC University tuition fee per credit for CSE?">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path>
+            </svg>
+            <span>Admissions &amp; fees</span>
+          </button>
+
+          <button class="nav-item" id="help-btn">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+              <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+            <span>Help</span>
+          </button>
+        </nav>
+
+        <div class="history-section" id="history-section" hidden>
+          <div class="history-label">Recent</div>
+          <div class="history-list" id="history-list"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Stage -->
+    <main class="main-stage" id="main-stage">
+      <header class="mobile-bar">
+        <button class="icon-btn" id="menu-toggle" aria-label="Toggle sidebar">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+        <span class="mobile-title">UniAssist</span>
+        <button class="icon-btn" id="mobile-new-chat" aria-label="New chat">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path>
+          </svg>
+        </button>
+      </header>
+
+      <!-- Conversation Area (hidden in empty state) -->
+      <section class="chat-scroll" id="chat-scroll" hidden>
+        <div class="chat-thread" id="chat-thread"></div>
+      </section>
+
+      <!-- Centered Empty Hero + Composer -->
+      <section class="stage-center" id="stage-center">
+        <h1 class="hero-title" id="hero-title">Which university are you aiming for?</h1>
+
+        <form class="composer" id="ask-form">
+          <button type="button" class="composer-plus" id="quick-toggle" title="Suggested questions" aria-label="Suggested questions">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+          </button>
+
+          <textarea
+            id="question-input"
+            rows="1"
+            maxlength="600"
+            placeholder="Ask UniAssist"
+            aria-label="Ask UniAssist"
+            required
+          ></textarea>
+
+          <button type="submit" id="send-btn" class="send-orb" title="Send" aria-label="Send message">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="19" x2="12" y2="5"></line>
+              <polyline points="5 12 12 5 19 12"></polyline>
+            </svg>
+          </button>
+        </form>
+
+        <div class="hero-actions" id="hero-actions">
+          <button type="button" class="ghost-pill" id="what-can-btn">What can you do?</button>
+        </div>
+
+        <div class="suggestions-popover" id="suggestions-popover" hidden>
+          <button type="button" class="suggestion-chip" data-q="What is the difference between semester and trimester systems?">
+            Semester vs trimester system
+          </button>
+          <button type="button" class="suggestion-chip" data-q="What is a credit hour in university?">
+            What is a credit hour?
+          </button>
+          <button type="button" class="suggestion-chip" data-q="BRAC University tuition fee per credit for CSE?">
+            BRACU CSE fee per credit
+          </button>
+          <button type="button" class="suggestion-chip" data-q="Compare BRACU and AIUB for CSE with my GPA 4.5 and limited budget">
+            Compare BRACU vs AIUB
+          </button>
+          <button type="button" class="suggestion-chip" data-q="প্রাইভেট ইউনিভার্সিটিতে পড়ার সাধারণ সুবিধাগুলো কী কী?">
+            বাংলা: সাধারণ প্রশ্ন
+          </button>
+        </div>
+
+        <p class="composer-footnote" id="composer-footnote" hidden>
+          UniAssist can make mistakes. Verify final deadlines &amp; fees on official university websites.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

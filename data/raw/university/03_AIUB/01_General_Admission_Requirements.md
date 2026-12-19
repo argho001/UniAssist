@@ -1,0 +1,25 @@
+AIUB Undergraduate Admission Schedule for B.Pharm. and LL.B. Programs American International University-Bangladesh (AIUB) has a separate admission schedule for B.Pharm. and LL.B. programs. For Spring 2026–27 (Slot-2), the online admission form opens on 18 October 2026, and the submission deadline is 29 November 2026 by 2:00 PM. The admission payment deadline is 30 November 2026 by 2:00 PM. The on-campus undergraduate written admission examination is scheduled for 1 December 2026 at 12:00 PM, and the written examination result will be published on 2 December 2026. The on-campus viva examination is scheduled for 3 December 2026, with the specific schedule to be announced later. The final result will be published on 7 December 2026 after 5:00 PM on the official AIUB website and notice boards. Selected candidates can complete admission and registration from 8 to 14 December 2026, excluding government holidays. The waiting list will be published on 15 December 2026. The department-wise orientation schedule will be announced later, and freshman classes are tentatively scheduled to begin on 24 January 2027.
+
+
+
+AIUB Undergraduate and Postgraduate Admission Schedule for Other Programs For all programs except B.Pharm. and LL.B., AIUB has a separate admission schedule for Spring 2026–27 (Slot-2). The online admission form opens on 14 December 2026, and the submission deadline is 3 January 2027 by 2:00 PM. The admission payment deadline is 4 January 2027 by 2:00 PM. The on-campus written admission examination is scheduled for 5 January 2027, with the undergraduate examination at 12:00 PM and the postgraduate examination at 6:30 PM. The written examination result will be published on 10 January 2027. The on-campus viva examination is scheduled for 11 January 2027, with the specific schedule to be announced later. The final result will be published on 14 January 2027 after 5:00 PM on the official AIUB website and notice boards. Admission and registration will take place from 17 to 20 January 2027, excluding government holidays. The waiting list will be published on 21 January 2027. The department-wise orientation schedule will be announced later, and freshman classes are tentatively scheduled to begin on 24 January 2027.
+
+
+AIUB Online Admission and Registration Process After admission results are published, selected candidates can immediately complete their admission and registration through the online portal at [https://admission.aiub.edu/](https://admission.aiub.edu/?utm_source=chatgpt.com). After successfully completing the process, freshman students receive an AIUB student ID and an official AIUB student email address through the Microsoft Office 365 Education platform. This email account provides access to official Microsoft Office 365 Education applications, including MS Teams, which is AIUB's official online teaching and learning platform. Candidates may also complete the admission process on campus if it is more convenient, but they must follow the applicable safety and security protocols while on university premises.
+
+
+
+Admission Eligibility Verification and Candidate Responsibilities Applicants must ensure that their academic credentials meet the admission requirements of their respective AIUB programs. Any discrepancy in academic credentials or submitted information is considered a major disciplinary violation and may result in cancellation of admission. Applicants are encouraged to check the notices on the official AIUB website regularly for admission announcements and updates. For admission-related assistance, candidates can contact AIUB at apply\@aiub.edu.
+
+
+
+AIUB Admission Requirements and Related Policies AIUB provides separate undergraduate and graduate program admission requirements. The university also maintains admission policies covering non-discriminatory admission, students with disabilities, and underrepresented groups. Its non-discriminatory admission policy states that qualified and selected students are admitted regardless of age, gender, sexual orientation, race, disability, color, or religion. AIUB also expresses its commitment to providing equal opportunities to qualified students with disabilities and students from underrepresented groups.
+
+
+
+International Student Admission Information AIUB provides admission information for international students and promotes its academic programs as an investment in higher education. The university highlights its combination of academic quality and affordability as part of the value of an AIUB degree. Applicants seeking international admission should refer to the university's official international student information.
+
+
+AIUB Fees and Scholarship Information AIUB provides information about tuition fees, other educational costs, and scholarship opportunities. The purpose of its scholarship program is to support deserving students by helping bridge the gap between the cost of education and their available financial resources.
+
+Source: [American International University-Bangladesh (AIUB)](https://www.aiub.edu/?utm_source=chatgpt.com)

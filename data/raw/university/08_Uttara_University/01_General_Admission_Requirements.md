@@ -1,0 +1,14 @@
+Uttara University – General Admission Requirements
+Uttara University offers admission to undergraduate and postgraduate programs for students from different educational backgrounds, including Bangla-medium, English-medium, diploma, and international qualifications.
+Undergraduate Admission Requirements
+Students applying for undergraduate programs generally need a minimum GPA of 2.50 in both SSC and HSC examinations separately, or a combined GPA of 6.00, provided that neither examination has a GPA below 2.00. Students applying to Science and Engineering programs must have a Science background and meet the required subject-grade conditions, including at least a C grade in Physics and Mathematics where specified. Applicants to programs such as BBA, English, Bangla, Law, and Islamic Studies may apply from any academic group, subject to the relevant program requirements.
+
+Applicants with a diploma qualification may apply to eligible programs if they meet the required SSC and diploma GPA conditions. Diploma qualifications must be from the Bangladesh Technical Education Board (BTEB), and some programs require a specific technical background.
+English-Medium Admission Requirements
+Students with GCE O-Level and A-Level qualifications must generally complete at least five O-Level subjects with an average grade point of 2.50 and at least two A-Level subjects with an average grade point of 2.00. Only one E grade is acceptable at A-Level. For programs with specific subject requirements, applicants must also satisfy the required A-Level subject grades. The grade equivalence scale is A = 5, B = 4, C = 3, D = 2, and E = 1.
+International Student Admission Requirements
+International applicants must have at least 50% marks in both Grade 10 and Grade 12 examinations. They must also obtain an equivalent certificate from the Ministry of Education.
+Postgraduate Admission Requirements
+Applicants to postgraduate programs generally need at least a second division or GPA 2.50 in both SSC and HSC examinations, or a combined GPA of 6.00, with neither examination below GPA 2.00. Applicants must also hold a relevant bachelor's degree from a university or accredited higher education institution, with a minimum CGPA of 2.00 on a 4.00 scale. The required undergraduate background depends on the postgraduate program. For example, MSc CSE requires a relevant computing or engineering degree with a strong Physics and Mathematics background, while MSc Mathematics and MSc Physics require the corresponding undergraduate subject background.
+
+Some postgraduate programs offer different admission routes depending on whether applicants hold an Honours or Pass bachelor's degree. Four-year BBA graduates are eligible for the one-year MBA program, while applicants from other backgrounds may apply for the two-year MBA program. Applicants to MPEd must additionally hold a BPEd professional degree.

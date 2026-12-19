@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/cache/
+adaptive_rag_flan_t5_small.zip
+.pytest_cache/
+.DS_Store
+temp/
+*.zip
+models/adaptive_rag_flan_t5_small/model.safetensors

@@ -1,0 +1,2 @@
+Academic Departments and Schools at Ahsanullah University of Science and Technology (AUST)
+Ahsanullah University of Science and Technology (AUST) consists of seven academic departments and one School of Business. Its academic departments include Civil Engineering (CE), Computer Science and Engineering (CSE), Electrical and Electronic Engineering (EEE), Mechanical and Production Engineering (MPE), Textile Engineering (TE), Arts and Sciences (A&S), and Architecture. The university also has a School of Business (SoB), which offers business-related academic programs.
