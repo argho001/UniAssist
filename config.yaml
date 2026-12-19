@@ -37,14 +37,13 @@ llm:
     base_url: "https://generativelanguage.googleapis.com/v1beta"
 
 retrieval:
-  # Pure dense FAISS IndexIVFPQ (no BM25)
+  # Pure dense FAISS IndexHNSWFlat (no BM25)
   mode: "dense"
-  index_type: "IndexIVFPQ"
-  ivfpq:
-    nlist: 16
-    m: 16
-    nbits: 8
-    nprobe: 8
+  index_type: "IndexHNSWFlat"
+  hnsw:
+    M: 32
+    efConstruction: 200
+    efSearch: 64
   index_dir: "data/index"
   embedding_model: "intfloat/multilingual-e5-small"
   top_k: 5

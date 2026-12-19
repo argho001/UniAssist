@@ -86,7 +86,7 @@ class FAISSPQRetriever(BaseRetriever):
         meta_path = index_dir / "meta.json"
         meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
         self.embedding_model_name = str(meta.get("embedding_model", "intfloat/multilingual-e5-small"))
-        self.index_type = str(meta.get("index_type", "IndexIVFPQ"))
+        self.index_type = str(meta.get("index_type", "IndexHNSWFlat"))
 
         self.chunks, self.is_dummy = _load_chunks(index_dir / "chunks.jsonl", allow_dummy)
         self.num_chunks = len(self.chunks)
@@ -96,6 +96,8 @@ class FAISSPQRetriever(BaseRetriever):
         self.index = faiss.read_index(str(index_dir / "index.faiss"))
         if hasattr(self.index, "nprobe"):
             self.index.nprobe = int(meta.get("nprobe", nprobe))
+        if hasattr(self.index, "hnsw"):
+            self.index.hnsw.efSearch = int(meta.get("efSearch", 64))
 
         self.encoder = EmbeddingEncoder(model_name=self.embedding_model_name, device=device)
 
